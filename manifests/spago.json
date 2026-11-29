@@ -346,5 +346,16 @@
       "hash": "sha256-jZH6+nOm7SO3qwF28LWiBBaxzgg4SNZbhdKyZQkirzY=",
       "url": "https://registry.npmjs.org/spago/-/spago-1.0.5.tgz"
     }
+  },
+  "1.0.6": {
+    "depsHash": "sha256-DVyYlEX22Fd7d3i7+k4NYATL/8k/G25RiRGM1UdDXnU=",
+    "lockfile": {
+      "hash": "sha256-VsHjuhPDL1D+J0cM0aMRYO7aDNEWoUlnw5+xpCG8og0=",
+      "url": "https://raw.githubusercontent.com/purescript/spago/641bf5f8007bdf3c7805c2d9eb46557fd7ec8fcc/package-lock.json"
+    },
+    "tarball": {
+      "hash": "sha256-pXDwJqGVNBmUjox7IrDE3jEGn9fipKSeOEDMtkGqowU=",
+      "url": "https://registry.npmjs.org/spago/-/spago-1.0.6.tgz"
+    }
   }
 }
