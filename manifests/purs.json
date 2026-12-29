@@ -1284,5 +1284,23 @@
       "hash": "sha256-7C9I2UjgzFhAuM613TXCguyGgtbdOuR8URMB3Sqi58M=",
       "url": "https://github.com/purescript/purescript/releases/download/v0.15.18-3/macos-arm64.tar.gz"
     }
+  },
+  "0.15.18-4": {
+    "x86_64-linux": {
+      "hash": "sha256-j+Ty8x2R2vO6Wf9LlxgK9UXfFxQnmQv2uxH/9YPnAJE=",
+      "url": "https://github.com/purescript/purescript/releases/download/v0.15.18-4/linux64.tar.gz"
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-I0dy6nFbowID4j9jml1CepoqzkKn3jsEnlj/BIfk0OU=",
+      "url": "https://github.com/purescript/purescript/releases/download/v0.15.18-4/macos.tar.gz"
+    },
+    "aarch64-linux": {
+      "hash": "sha256-NzKiGj7Mv11k1um2IetUA9vcxiqktCE0t8gISONzogA=",
+      "url": "https://github.com/purescript/purescript/releases/download/v0.15.18-4/linux-arm64.tar.gz"
+    },
+    "aarch64-darwin": {
+      "hash": "sha256-fOG1lHbnCm9Beb3y3opvNsQEQiK9N3Owx0e8vNqEC9g=",
+      "url": "https://github.com/purescript/purescript/releases/download/v0.15.18-4/macos-arm64.tar.gz"
+    }
   }
 }
